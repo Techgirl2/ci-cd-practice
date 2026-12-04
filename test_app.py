@@ -6,7 +6,7 @@ class TestApp(unittest.TestCase):
         self.assertEqual(hello_world(), "Hello, World!")
 
     def test_smiley(self):
-        self.assertEqual(smiley(), ":(")
+        self.assertEqual(smiley(), ":)")
 
 if __name__=="__main__":
     unittest.main()
